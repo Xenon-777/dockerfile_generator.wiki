@@ -1,4 +1,3 @@
-<h3 class="sectionedit1" id="dockerfile_generator">dockerfile_generator</h3>
 <div class="level3">
 
 <p>
