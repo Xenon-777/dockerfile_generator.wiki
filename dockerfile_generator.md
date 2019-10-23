@@ -156,3 +156,4 @@ Die Classe heist dockerfile_creater.
 </table></div>
 
 </div>
+Man kann einen -p Parameter an ein Build Python Script übergeben damit neben den Latest Tag auch der Production Tag erstellt wird.
